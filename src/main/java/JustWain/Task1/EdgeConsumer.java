@@ -1,8 +1,0 @@
-package JustWain.Task1;
-
-@FunctionalInterface
-public interface EdgeConsumer {
-
-    void accept(int to, long weight);
-
-}
